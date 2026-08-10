@@ -1,8 +1,9 @@
 # Most Basic Adventure
 
 A deliberately small C++/SDL2 starting point for a Linux adventure game. It
-opens a resizable window, draws the supplied PNG background and character, and
-exits cleanly when any key is pressed (or the window is closed).
+opens a resizable world map with a route and clickable points of interest. A
+point loads and displays its destination PNG; Escape returns to the map (or
+exits while already on the map).
 
 ## Requirements
 
@@ -37,4 +38,12 @@ to SDL's software renderer, making the example suitable for low-end systems.
 
 ## Map
 
-Pick a destination from the map
+Pick one of the three circular destinations from the map. The mouse position
+is translated into the map's 960x540 logical coordinate system, so clicking
+continues to work when the window is resized or displayed on a HiDPI screen.
+
+Destinations are data-driven by the `kPointsOfInterest` array in
+`src/main.cpp`. Each entry provides a position, hit radius, image path relative
+to `assets/`, and window title. To add a location, copy its PNG under `assets/`
+and add an array entry; the existing event loop will load it on click and the
+build already copies the complete assets directory beside the executable.
