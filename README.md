@@ -21,6 +21,7 @@ specific code is used by the game.
 ## Build and run
 
 ```sh
+rm -fr ./build
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build
 ./build/most-basic-adventure
@@ -34,16 +35,6 @@ images in an `assets` directory beside it.
 The renderer first requests hardware acceleration and automatically falls back
 to SDL's software renderer, making the example suitable for low-end systems.
 
-## Build
+## Map
 
-```
-rm -rf build
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
-cmake --build build -j$(nproc)
-```
-
-## Run
-
-```
-./build/most-basic-adventure
-```
+Pick a destination from the map
