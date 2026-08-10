@@ -41,6 +41,8 @@ to SDL's software renderer, making the example suitable for low-end systems.
 Pick one of the three circular destinations from the map. The mouse position
 is translated into the map's 960x540 logical coordinate system, so clicking
 continues to work when the window is resized or displayed on a HiDPI screen.
+The map artwork is loaded from `assets/map-ready.png`, with destinations at
+the artwork's Home, School, and Swimming pool markers.
 
 Destinations are data-driven by the `kPointsOfInterest` array in
 `src/main.cpp`. Each entry provides a position, hit radius, image path relative

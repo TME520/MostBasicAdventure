@@ -32,9 +32,9 @@ struct PointOfInterest {
 
 // Adding a destination only requires another entry and its PNG in assets/.
 constexpr std::array<PointOfInterest, 3> kPointsOfInterest{{
-    {{230, 350}, 22, "basic/background.png", "Most Basic Adventure — Meadow"},
-    {{480, 235}, 22, "background.png", "Most Basic Adventure — Lake"},
-    {{735, 330}, 22, "basic/background.png", "Most Basic Adventure — Castle"},
+    {{177, 135}, 22, "basic/background.png", "Most Basic Adventure — Home"},
+    {{432, 372}, 22, "background.png", "Most Basic Adventure — School"},
+    {{806, 134}, 22, "basic/background.png", "Most Basic Adventure — Swimming pool"},
 }};
 
 std::string assetPath(const char* filename) {
@@ -164,7 +164,7 @@ int main(int, char**) {
     }
     SDL_RenderSetLogicalSize(renderer.get(), kMapWidth, kMapHeight);
 
-    Texture map = loadTexture(renderer.get(), "background.png");
+    Texture map = loadTexture(renderer.get(), "map-ready.png");
     if (!map) {
         return 1;
     }
